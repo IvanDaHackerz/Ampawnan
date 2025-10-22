@@ -1,0 +1,55 @@
+/* style.css */
+.sidebar-button {
+    -fx-background-color: transparent;
+    -fx-text-fill: black;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-alignment: CENTER_LEFT;
+    -fx-padding: 20 0 20 15;
+}
+
+.sidebar-button:hover {
+    -fx-background-color: #D5E1E8;
+}
+
+.sidebar-button:selected {
+    -fx-background-color: #D5E1E8;
+    -fx-text-fill: white;
+}
+
+.scroll-pane,
+.scroll-pane:focused {
+    -fx-background-insets: 0;
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+    -fx-focus-color: transparent;
+    -fx-faint-focus-color: transparent;
+}
+
+.vbox,
+.vbox:focused {
+    -fx-background-insets: 0;
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+    -fx-focus-color: transparent;
+    -fx-faint-focus-color: transparent;
+}
+
+#viewApplicationsBtn {
+    -fx-background-color: DODGERBLUE;
+}
+
+#viewApplicationsBtn:hover {
+    -fx-background-color: #63a4ff;
+}
+
+
+
+
+
+
+
+
+
+
+
